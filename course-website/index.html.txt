@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>課程資源</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <img src="images/icon.png" alt="課程圖示" class="header-icon">
+            <h1>課程資源中心</h1>
+        </header>
+
+        <main>
+            <section class="course-card">
+                <h2>餐旅人力資源管理</h2>
+                <p>本課程探討餐旅業的人力資源策略、招募、訓練與績效管理。</p>
+                <a href="#" class="resource-link">課程大綱下載</a>
+                <a href="#" class="resource-link">指定閱讀清單</a>
+            </section>
+
+            <section class="course-card">
+                <h2>餐旅統計學</h2>
+                <p>本課程教授統計學在餐旅管理研究與決策中的應用。</p>
+                <a href="#" class="resource-link">公式與圖表範例</a>
+                <a href="#" class="resource-link">SPSS操作手冊</a>
+            </section>
+
+            <section class="tips-card">
+                <h2>期末考資訊</h2>
+                <button id="toggle-tips-btn">顯示/隱藏 考試重點</button>
+                <div id="exam-tips" class="hidden">
+                    <p><strong>考試重點：</strong>請務必複習課堂中提到的所有案例分析，特別是關於員工激勵理論的應用部分。統計學部分，請確保熟悉假設檢定的步驟與判讀。</p>
+                </div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

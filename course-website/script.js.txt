@@ -1,0 +1,17 @@
+// 當整個網頁文件都載入完成後，執行裡面的程式碼
+document.addEventListener('DOMContentLoaded', function() {
+
+    // 找到ID為 'toggle-tips-btn' 的按鈕元素
+    const toggleButton = document.getElementById('toggle-tips-btn');
+
+    // 找到ID為 'exam-tips' 的內容區塊元素
+    const tipsDiv = document.getElementById('exam-tips');
+
+    // 為按鈕加上一個點擊事件的監聽器
+    toggleButton.addEventListener('click', function() {
+        // 切換(toggle)內容區塊的 'hidden' class
+        // 如果有 'hidden' class，就移除它 (區塊顯示)
+        // 如果沒有 'hidden' class，就加上它 (區塊隱藏)
+        tipsDiv.classList.toggle('hidden');
+    });
+});
